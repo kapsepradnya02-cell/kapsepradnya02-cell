@@ -1,71 +1,39 @@
-<div align="center">
-  <img src="./profile_animation.gif" width="100%" alt="Pradnya - Automation & Robotics Engineering Student">
-</div>
+# Hi, I'm Pradnya Yuvraj Kapse
 
-# 💫 About Me:
+**Automation & Robotics Engineering Undergraduate**
 
-👋 Hi, I'm Pradnya  
-🤖⚙️Automation & Robotics Engineer
+Mechanical Design | CAD Modeling | Embedded Systems | Robotics
 
----
+[Portfolio](https://pradnya-kapse-engineering.arisenlaugh4.chatgpt.site) | [LinkedIn](https://www.linkedin.com/in/pradnya-k/)
 
-## 🌐 Socials:
+## About Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/pradnya-k/)
+I am an engineering undergraduate interested in mechanical design, automation, robotics and embedded systems. I am developing practical engineering skills through CAD projects and hands-on learning.
 
----
+## Featured Projects
 
-## 💻 Tech Stack
+| Project | Description |
+| --- | --- |
+| [Inline 4-Cylinder Engine Mechanism](https://github.com/kapsepradnya02-cell/Inline-4-Cylinder-Engine-Mechanism) | Mechanical assembly and SolidWorks CAD modeling |
+| [Gaming Mouse CAD](https://github.com/kapsepradnya02-cell/Gaming-mouse-CAD) | 3D product design and ergonomic modeling |
+| [Engineering Portfolio](https://pradnya-kapse-engineering.arisenlaugh4.chatgpt.site) | Personal engineering portfolio and project showcase |
 
-### 👩‍💻 Programming Languages
+## Technical Skills
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,cpp,js&perline=3" />
-</p>
+- **CAD:** SolidWorks, 3D modeling, part and assembly design
+- **Programming:** Python, HTML, CSS, JavaScript fundamentals
+- **Embedded Systems:** Arduino, ESP32, sensors and transducers
+- **Electronics:** KiCad fundamentals (learning)
+- **Development Tools:** Git, GitHub, VS Code
 
-### 🌐 Web Development
+## Certifications & Activities
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js&perline=3" />
-</p>
+- SolidWorks Fundamentals - Udemy
+- NCC A Certificate
+- Smart India Hackathon 2026 - Low-Latency Voice Activator project contribution
 
-### ⚙️ CAD & Mechanical Design
+## Currently Learning
 
-<p align="left">
-  <img src="https://cdn.simpleicons.org/dassaultsystemes" width="48" height="48" alt="SolidWorks"/>
-  <img src="https://skillicons.dev/icons?i=autocad&perline=1" />
-</p>
-
-**SolidWorks • AutoCAD • 3D Modeling • Part Design • Product Design**
-
-### 🎨 UI/UX & Design
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=figma&perline=1" />
-</p>
-
-**UI/UX Design • Wireframing • Prototyping • User-Centered Design**
-
-### 🤖 Robotics & Embedded Systems
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=arduino&perline=1" />
-</p>
-
-**Robotics • Automation • Embedded Systems • Sensors & Actuators**
-
-### 🔌 Electronics & PCB Design
-
-<p align="left">
-  <img src="https://cdn.simpleicons.org/kicad" width="48" height="48" alt="KiCad"/>
-</p>
-
-**KiCad • PCB Design • Circuit Design**
-
-### 🛠️ Tools & Development
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode&perline=3" />
-</p>
-
----
+- Mechanical design and robotic assemblies
+- Embedded systems and PCB design
+- Python and engineering problem-solving
