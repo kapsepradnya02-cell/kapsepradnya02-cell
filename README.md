@@ -4,7 +4,7 @@
 
 Mechanical Design | CAD Modeling | Embedded Systems | Robotics
 
-[Portfolio](https://pradnya-kapse-engineering.arisenlaugh4.chatgpt.site) | [LinkedIn](https://www.linkedin.com/in/pradnya-k/)
+[Portfolio](https://kapsepradnya02-cell.github.io/) | [LinkedIn](https://www.linkedin.com/in/pradnya-k/)
 
 ## About Me
 
